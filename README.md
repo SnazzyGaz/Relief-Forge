@@ -41,7 +41,7 @@ Launch it, drop an image, and generate. The Forge engine warms up automatically 
 
 - **Windows 10 or 11** (64-bit)
 - **GPU:** Any DirectX 12 / WebGPU-capable graphics card recommended for fast generation (automatic CPU fallback included)
-- **A clean input picture:** sharp, evenly lit, with the subject separated from its background (transparency or a flat colour works best)
+- **Any input picture:** works straight on real-world photos (portraits, pets, glossy cars, noisy or low-res shots) as well as clean renders, transparent PNGs and flat chroma backdrops
 
 ---
 
@@ -104,8 +104,8 @@ Start in the **Recommended** group at the top of the Preset menu:
 
 ## Tips
 
-- **Input quality beats sliders.** A sharp, evenly lit subject on a transparent or solid-colour background produces a cleaner relief than any post-processing can. Crop close to the subject.
-- **Matte stone look for tricky photos.** For shiny or strongly coloured photos (cars, jewellery, patterned fur), converting the image to plain matte clay or stone on a flat background first gives cleaner carved geometry.
+- **Input quality still helps, even with the v2.2 engine.** The integrated engine handles straight real-world photos, faces, hair, fur and glare far better out of the box, while a sharp, evenly lit subject on transparency or chroma green gives the cleanest possible cutout.
+- **Matte stone look for hero pieces.** For extreme reflections or pitch-black shadows where fine detail isn't visible in the raw photo, converting to matte white stone first still unlocks the ultimate sculpted ceiling.
 - **Use 16-bit PNG for CNC and fibre lasers.** 8-bit height maps have only 256 levels and show visible stair-stepping on smooth curves.
 - **Check Process sim before cutting.** Red highlights show narrow crevices your chosen bit cannot reach, letting you plan a smaller finishing / rest-pass bit before you clamp stock to the bed.
 - **Save `.relief` projects** so you can revisit presets, brushwork and exports later without re-running generation.
