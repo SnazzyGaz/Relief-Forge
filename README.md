@@ -33,7 +33,7 @@ Under the hood, Relief Forge runs a single integrated **unified relief engine** 
 | | |
 |---|---|
 | **Windows installer** *(recommended)* | [`Relief-Forge-*-windows-setup.exe`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) — one-click installer with Start Menu & Desktop shortcuts |
-| **Windows portable** | [`Relief-Forge-*-windows-portable.exe`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) — single self-contained app, no installation needed |
+| **Windows portable** | [`Relief-Forge-*-windows-portable.zip`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) — unzip and run, no installation needed |
 
 Launch it, drop an image, and generate. The Forge engine warms up automatically in the background and stays ready on your GPU.
 
