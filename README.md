@@ -41,7 +41,7 @@ Launch it, drop an image, and generate. The Forge engine warms up automatically 
 
 - **Windows 10 or 11** (64-bit)
 - **GPU:** Any DirectX 12 / WebGPU-capable graphics card recommended for fast generation (automatic CPU fallback included)
-- **Any input picture:** works straight on real-world photos (portraits, pets, glossy cars, noisy or low-res shots) as well as clean renders, transparent PNGs and flat chroma backdrops
+- **Any input picture:** works straight on real-world photos (portraits, black/dark-furred pets, wildlife, challenge coins with metallic glare, glossy cars, ornate wood & stone carvings), **2D artwork** (vintage engravings, tattoo flash, thin B&W line-art, flat vectors, emblems, inverted seals, ukiyo-e), clean 3D renders, transparent PNGs and studio chroma backdrops
 
 ---
 
@@ -104,7 +104,7 @@ Start in the **Recommended** group at the top of the Preset menu:
 
 ## Tips
 
-- **Input quality still helps, even with the v2.2 engine.** The integrated engine handles straight real-world photos, faces, hair, fur and glare far better out of the box, while a sharp, evenly lit subject on transparency or chroma green gives the cleanest possible cutout.
+- **Input quality still helps, even with the v2.3 engine.** The integrated engine handles real-world photos, challenge coins with specular glare, dark fur, wildlife, ornate carvings, and flat 2D artwork (engravings, tattoo flash, vectors, line-art) out of the box — while a sharp, evenly lit subject on transparency or studio chroma gives the cleanest possible cutout.
 - **Matte stone look for hero pieces.** For extreme reflections or pitch-black shadows where fine detail isn't visible in the raw photo, converting to matte white stone first still unlocks the ultimate sculpted ceiling.
 - **Use 16-bit PNG for CNC and fibre lasers.** 8-bit height maps have only 256 levels and show visible stair-stepping on smooth curves.
 - **Check Process sim before cutting.** Red highlights show narrow crevices your chosen bit cannot reach, letting you plan a smaller finishing / rest-pass bit before you clamp stock to the bed.
