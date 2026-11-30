@@ -53,8 +53,8 @@ Launch it, drop an image, and generate. The Forge engine warms up automatically 
 - **Smart background masking**: detects transparency and flat chroma backdrops automatically, or lets you pick a colour, use the AI subject mask, or paint **Keep / Remove** by hand
 
 **Presets**
-- **Recommended presets** tuned across coins, medallions, emblems, statues, animals and panels — new images start from *Anchored · all-rounder*
-- **Decide for me…** runs the Recommended presets on your image and compares them side-by-side with a scored pick
+- **6 purpose-built Recommended presets** tuned specifically for the v2.4 unified relief engine — new images start from *True Sculpt · all-rounder*
+- **Decide for me…** runs all Recommended presets on your image and compares them side-by-side with a scored pick
 - Save, export and import your own custom presets (leaving per-image edge and mask settings intact)
 
 **Shaping**
@@ -64,7 +64,7 @@ Launch it, drop an image, and generate. The Forge engine warms up automatically 
 - **Pre/Post layers** to blend additional height maps, a **touch-up brush** (Raise / Lower / Smooth), and full **Undo / Redo** (`Ctrl+Z` / `Ctrl+Y`)
 
 **Checking it**
-- **Live 3D showroom** with 50+ physical materials (metals, woods, stone, ceramic, resin, 3D-print plastics), finishes (patina, enamel fill, laser burn, proof coin), real-size scale references, directional lighting and original-image skin view
+- **Live 3D showroom** with 50+ physical materials (metals, woods, stone, ceramic, resin, 3D-print plastics), finishes (patina, enamel fill, laser burn, proof coin), real-size scale references, directional lighting, original-image skin view, and a **3-tier 3D Performance Gear** (`Eco (low GPU)` / `Balanced` / `Studio`) with automatic GPU detection for smooth orbiting on integrated laptop GPUs and 4K displays alike
 - **Process sim**: simulates what a real CNC bit (ball-nose, tapered ball, V-bit, flat or bull-nose with stepover ridges), FDM/resin printer, or fibre/CO₂/diode laser can actually cut — shown as a colour-coded picture or live in 3D, with a saved library for your own tools
 
 **Saving**
@@ -90,10 +90,12 @@ Start in the **Recommended** group at the top of the Preset menu:
 
 | Subject | Recommended preset |
 |---|---|
-| Not sure / general | **Anchored · all-rounder**, or press **Decide for me…** |
-| Coin, medal, badge, emblem | **Anchored · coin & medal** |
-| Statue, portrait, creature | **Anchored · keeps volume** (deepest form) or **Anchored · crisp contrast** (punchier detail) |
-| Scenes and decorative panels | **Anchored · all-rounder** or **Crisp · classic base** |
+| Not sure / general | **True Sculpt · all-rounder**, or press **Decide for me…** |
+| Coin or medallion | **Coin & Medallion** |
+| Face, glasses, pet or portrait | **Portrait & Pet** |
+| Statue, bust or classical drapery | **Statue & High Relief** |
+| Badge, crest, logo, tattoo or 2D art | **2D Art, Badge & Crest** |
+| Shallow 1–3 mm laser, watch gears, fossils or carved panel | **Shallow Laser & CNC Panel** |
 | Starting from scratch | **Neutral · base only** |
 
 ![Relief Forge 3D showroom: carved medallion rendered in Aged Bronze](docs/images/3d.png)
@@ -104,7 +106,7 @@ Start in the **Recommended** group at the top of the Preset menu:
 
 ## Tips
 
-- **Input quality still helps, even with the v2.3 engine.** The integrated engine handles real-world photos, challenge coins with specular glare, dark fur, wildlife, ornate carvings, and flat 2D artwork (engravings, tattoo flash, vectors, line-art) out of the box — while a sharp, evenly lit subject on transparency or studio chroma gives the cleanest possible cutout.
+- **Input quality still helps, even with the v2.4 engine.** The integrated engine handles real-world photos, eyeglasses/sunglasses glare, vintage sepia portraits, mechanical watch gears, chrome hardware, challenge coins with specular glare, dark fur, wildlife, ornate carvings, and flat 2D artwork (engravings, tattoo flash, vectors, manga/comics, line-art) out of the box — while a sharp, evenly lit subject on transparency or studio chroma gives the cleanest possible cutout.
 - **Matte stone look for hero pieces.** For extreme reflections or pitch-black shadows where fine detail isn't visible in the raw photo, converting to matte white stone first still unlocks the ultimate sculpted ceiling.
 - **Use 16-bit PNG for CNC and fibre lasers.** 8-bit height maps have only 256 levels and show visible stair-stepping on smooth curves.
 - **Check Process sim before cutting.** Red highlights show narrow crevices your chosen bit cannot reach, letting you plan a smaller finishing / rest-pass bit before you clamp stock to the bed.
