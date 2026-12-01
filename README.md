@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/SnazzyGaz/Relief-Forge/releases/latest"><b>⬇ Download v2.5.0 (Windows)</b></a> ·
+  <a href="https://snazzygaz.itch.io/relief-forge"><b>Itch.io Storefront</b></a> ·
   <a href="#across-every-maker-niche">Examples</a> ·
   <a href="#built-for-real-machines">In the Workshop</a> ·
   <a href="#features">Features</a> ·
@@ -66,7 +67,7 @@ Inspect your carving at true millimetre dimensions across stone, metal, wood, an
 | **Windows Installer** *(recommended)* | [`Relief-Forge-2.5.0-windows-setup.exe`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | One-click install with Start Menu &amp; Desktop shortcuts + automatic update notifications |
 | **Windows Portable** | [`Relief-Forge-2.5.0-windows-portable.zip`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | Unzip and run anywhere — no installation required |
 
-> **100% Free / Pay What You Want.** Everything runs offline on your own machine — zero accounts, zero telemetry, zero per-image fees. Everything you export (16-bit PNGs, STLs, normal maps) is yours to keep and sell, including for commercial workshop production.
+> **100% Free / Pay What You Want.** Also available on [Itch.io](https://snazzygaz.itch.io/relief-forge). Everything runs offline on your own machine — zero accounts, zero telemetry, zero per-image fees. Everything you export (16-bit PNGs, STLs, normal maps) is yours to keep and sell, including for commercial workshop production.
 
 ### System Requirements
 - **Windows 10 or 11** (64-bit)
