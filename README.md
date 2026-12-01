@@ -1,122 +1,163 @@
 <p align="center">
-  <img src="docs/images/banner.jpg" alt="Relief Forge: turn images into sculptable reliefs. A photo becomes a height map, then a sculptable relief ready for CNC, laser or 3D printing.">
+  <img src="docs/images/banner.jpg" alt="Relief Forge 2.5 — Turn any photo, coin, sculpture, or 2D artwork into a carvable bas-relief locally on your GPU.">
 </p>
 
-<p align="center"><b>Turn any picture into a carvable bas-relief.</b><br>
-16-bit height maps, watertight STLs, mould pour boxes and lithophanes for CNC, laser engraving, 3D printing and casting — 100% offline on your GPU.</p>
+<p align="center">
+  <b>Turn any picture into a carvable 3D bas-relief — 100% locally on your GPU.</b><br>
+  Full 16-bit height maps, watertight binary STLs, silicone mould boxes and lithophanes for CNC routers, fibre lasers, 3D printers and casting.<br>
+  <b>Free &amp; offline · No cloud uploads · No subscriptions · No per-image credits.</b>
+</p>
 
 <p align="center">
-  <a href="https://github.com/SnazzyGaz/Relief-Forge/releases/latest"><b>Download</b></a> ·
-  <a href="#what-it-does">What it does</a> ·
+  <a href="https://github.com/SnazzyGaz/Relief-Forge/releases/latest"><b>⬇ Download v2.5.0 (Windows)</b></a> ·
+  <a href="#across-every-maker-niche">Examples</a> ·
+  <a href="#built-for-real-machines">In the Workshop</a> ·
   <a href="#features">Features</a> ·
-  <a href="#how-it-works">How it works</a> ·
-  <a href="#tips">Tips</a> ·
+  <a href="#quick-start-in-3-steps">How to Use</a> ·
   <a href="#licence">Licence</a>
 </p>
 
-![Relief Forge: carved medallion in the Sculpt step](docs/images/sculpt.png)
+---
+
+## Across Every Maker Niche
+
+Drop almost anything in — real outdoor photos with busy backgrounds, dark dramatic portraits, challenge coins, wildlife carvings, pet portraits, classical statues, or flat 2D black-and-white vectors — and **Relief Forge 2.5** predicts orthographic depth, sculptural surface normals, and an automatic **Smart Subject** cutout in one local pass.
+
+<p align="center">
+  <img src="docs/images/niche-showcase.jpg" alt="Relief Forge 2.5 across six maker niches: busy outdoor photos, moody portraits, challenge coins, wood CNC plaques, 2D vectors, pet keepsakes, 8K resin panels and classical marble.">
+</p>
 
 ---
 
-## What it does
+## Built for Real Machines
 
-Relief Forge turns an ordinary picture into a **height map**: a greyscale image where **white = high** and **black = low**. CNC routers, fibre lasers and 3D printers read that height map as depth, turning your artwork, render, coin or photo into a raised, carved object — a medallion, badge, plaque, stone panel or statue relief.
+Whether you cut hardwoods on a 3-axis CNC, deep-engrave brass &amp; steel on a fibre laser, print 8K resin relief masters for silicone casting, or carve heirloom pet keepsakes — Relief Forge exports true **16-bit greyscale PNGs** (65,536 height levels, zero 8-bit stair-stepping) and **watertight millimetre-scaled STLs** straight into **Vectric Aspire / VCarve, Carveco, LightBurn, EZCAD, Fusion 360, Blender, Chitubox, Lychee, OrcaSlicer &amp; PrusaSlicer**.
 
-Under the hood, Relief Forge runs a single integrated **unified relief engine** trained specifically for bas-relief geometry. In one pass it predicts orthographic depth, sculptural surface normals and subject masking together — then gives you presets and sculpting sliders to dial in the form, a live 3D showroom, a machine **Process sim**, and direct export to 16-bit PNG, STL and more.
+<p align="center">
+  <img src="docs/images/demo-coin-depth.png" alt="One-click conversion from an input Kraken coin image to a 16-bit greyscale depth map in Relief Forge 2.5 for LightBurn, EZCAD, and CNC.">
+</p>
 
-**Everything is built in and runs locally on your computer.** No cloud uploads, no subscriptions, no per-image credits, and zero model downloads or setup.
+<p align="center">
+  <img src="docs/images/geisha-cycles-clay.jpg" alt="Raw untextured 16-bit bas-relief displacement exported from Relief Forge v2.5.0 and rendered objectively in Blender Cycles.">
+</p>
+<p align="center"><sub><i>Objective 16-bit geometry proof: raw displacement straight out of Relief Forge v2.5.0 rendered untextured in Blender Cycles (zero manual sculpting).</i></sub></p>
+
+<p align="center">
+  <img src="docs/images/insitu-workshop.jpg" alt="Simulated physical outcomes visualised from Relief Forge v2.5.0 height maps and STLs across CNC walnut milling, fibre laser brass coins, blackened steel plaques, 8K SLA resin masters and cherry wood pet keepsakes.">
+</p>
+<p align="center"><sub><i>Simulated physical workshop outcomes visualised from real Relief Forge v2.5.0 height maps and STLs.</i></sub></p>
+
+---
+
+## Live 3D Showroom — 50+ Preview Finishes
+
+Inspect your carving at true millimetre dimensions across stone, metal, wood, and resin finishes with raking directional studio lighting — rendered live inside Relief Forge with zero external renderer.
+
+<p align="center">
+  <img src="docs/images/mascot-materials.jpg" alt="Live 3D Showroom showing the same Relief Forge 2.5 carving across five finishes: Walnut Satin, Oak Satin Oil, Aged Bronze, Carrara Marble and Amber Resin.">
+</p>
 
 ---
 
 ## Download
 
-| | |
-|---|---|
-| **Windows installer** *(recommended)* | [`Relief-Forge-*-windows-setup.exe`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) — one-click installer with Start Menu & Desktop shortcuts |
-| **Windows portable** | [`Relief-Forge-*-windows-portable.zip`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) — unzip and run, no installation needed |
+| Edition | Download | Notes |
+|---|---|---|
+| **Windows Installer** *(recommended)* | [`Relief-Forge-2.5.0-windows-setup.exe`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | One-click install with Start Menu &amp; Desktop shortcuts + automatic update notifications |
+| **Windows Portable** | [`Relief-Forge-2.5.0-windows-portable.zip`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | Unzip and run anywhere — no installation required |
 
-Launch it, drop an image, and generate. The Forge engine warms up automatically in the background and stays ready on your GPU.
+> **100% Free / Pay What You Want.** Everything runs offline on your own machine — zero accounts, zero telemetry, zero per-image fees. Everything you export (16-bit PNGs, STLs, normal maps) is yours to keep and sell, including for commercial workshop production.
 
-### What you need
-
+### System Requirements
 - **Windows 10 or 11** (64-bit)
 - **GPU:** Any DirectX 12 / WebGPU-capable graphics card recommended for fast generation (automatic CPU fallback included)
-- **Any input picture:** works straight on real-world photos (portraits, black/dark-furred pets, wildlife, challenge coins with metallic glare, glossy cars, ornate wood & stone carvings), **2D artwork** (vintage engravings, tattoo flash, thin B&W line-art, flat vectors, emblems, inverted seals, ukiyo-e), clean 3D renders, transparent PNGs and studio chroma backdrops
+- **Zero setup:** The unified relief engine is bundled inside the app — launch, drop an image, and go.
+
+---
+
+## Inside Relief Forge 2.5
+
+### 1 · Smart Subject Background Cutout
+No more tedious manual masking on busy outdoor or studio photos. **Smart Subject** isolates the foreground statue, coin, portrait, or pet cleanly with a live **Background cutoff** slider, automatic speck cleanup, and optional **Keep / Remove** touch-up painting.
+
+<p align="center">
+  <img src="docs/images/app-smart-subject.png" alt="Relief Forge v2.5.0 Smart Subject cleanly isolating an outdoor bronze eagle statue from a palace facade and trees.">
+</p>
+
+### 2 · Live 3D Showroom (Samurai &amp; Challenge Coins)
+Dial in real millimetre width, relief depth, base thickness, and finishes live — with instant 3-tier GPU scaling (`Eco` / `Balanced` / `Studio`) so orbiting stays silky smooth on laptops and desktop workstations alike.
+
+<p align="center">
+  <img src="docs/images/app-3d-coin.png" alt="Relief Forge v2.5.0 Live 3D Showroom displaying the Coin & Medallion preset on a Brass Kraken challenge coin.">
+</p>
+
+<p align="center">
+  <img src="docs/images/app-3d-samurai.png" alt="Relief Forge v2.5.0 Live 3D Showroom displaying a Samurai Skull relief in Antique Silver.">
+</p>
+
+### 3 · Machine Process Sim ("Check Before You Clamp Stock")
+Simulate what your real **CNC router bit** (ball-nose, tapered ball-nose, V-bit, flat or bull-nose with stepover ridges), **fibre / CO₂ / diode laser**, or **FDM / SLA resin printer** can actually reproduce — highlighting unreachable crevices in red before you waste hardwood or brass blanks.
+
+<p align="center">
+  <img src="docs/images/app-process-sim.png" alt="Relief Forge v2.5.0 Process Sim showing a 3 mm ball-nose reach analysis on a 180 mm Baroque Lion carving.">
+</p>
 
 ---
 
 ## Features
 
-**Making the relief**
-- **Single-pass unified engine**: predicts orthographic depth, sculptural surface normals and subject mask together — crisp relief detail anchored cleanly to true front-to-back volume without tilting or bowling
-- **Three quality levels**: **Fast** (`1024 px`), **High** (`2048 px`) and **Ultra** (`3072 px`) with automatic tiled passes, flip/shift averaging and patch-grid cleanup built right in
-- **Smart background masking**: detects transparency and flat chroma backdrops automatically, or lets you pick a colour, use the AI subject mask, or paint **Keep / Remove** by hand
+**Generation &amp; Cutout**
+- **Single-pass unified relief engine**: predicts orthographic depth, sculptural surface normals and subject mask together — crisp relief detail anchored cleanly to true front-to-back volume without bowling or skewing
+- **Three quality levels**: **Fast** (`1024 px`), **High** (`2048 px`) and **Ultra** (`3072 px`) with automatic tiled detail passes and seam-free stitching
+- **Smart Subject masking**: automatic transparency, chroma backdrop, or AI **Smart Subject** cutout with live **Background cutoff**, speck fill, edge smoothing, and **Keep / Remove** paint brush
+- **Right-click clipboard workflow**: right-click any 2D preview (Height map, Shaded, Normals, Depth, Mask) to **Copy image (`Ctrl+C`)** or **Save PNG…** straight into your workflow
 
-**Presets**
-- **6 purpose-built Recommended presets** tuned specifically for the v2.4 unified relief engine — new images start from *True Sculpt · all-rounder*
-- **Decide for me…** runs all Recommended presets on your image and compares them side-by-side with a scored pick
-- Save, export and import your own custom presets (leaving per-image edge and mask settings intact)
+**Sculpting &amp; Presets**
+- **6 purpose-built Recommended presets** (*Anchored · all-rounder*, *Coin &amp; Medallion*, *Portrait &amp; Pet*, *Statue &amp; High Relief*, *2D Art, Badge &amp; Crest*, *Shallow Laser &amp; CNC Panel*) plus **Decide for me…** side-by-side comparison
+- **Shape, finish &amp; edge tools**: depth anchoring, relief compression, field &amp; ring levelling, detail EQ, crease deepening, interactive height curve, soft edge roll-off, **Rim lock** for even 360° coin edges, and **Mould draft** for clean silicone/resin release
+- **Touch-up brush &amp; layers**: Raise / Lower / Smooth brushwork, Pre/Post height layers, custom preset export/import, and full **Undo / Redo** (`Ctrl+Z` / `Ctrl+Y`)
 
-**Shaping**
-- **Shape, finish and edge controls**: depth anchoring, relief compression, field levelling, detail EQ, crease deepening, interactive height curve and soft roll-off to the background
-- **Rim lock** for coins and medallions: locks an even rim profile all the way around (double-click to auto-detect width)
-- **Mould draft**: slopes steep walls so silicone and resin casts release cleanly
-- **Pre/Post layers** to blend additional height maps, a **touch-up brush** (Raise / Lower / Smooth), and full **Undo / Redo** (`Ctrl+Z` / `Ctrl+Y`)
-
-**Checking it**
-- **Live 3D showroom** with 50+ physical materials (metals, woods, stone, ceramic, resin, 3D-print plastics), finishes (patina, enamel fill, laser burn, proof coin), real-size scale references, directional lighting, original-image skin view, and a **3-tier 3D Performance Gear** (`Eco (low GPU)` / `Balanced` / `Studio`) with automatic GPU detection for smooth orbiting on integrated laptop GPUs and 4K displays alike
-- **Process sim**: simulates what a real CNC bit (ball-nose, tapered ball, V-bit, flat or bull-nose with stepover ridges), FDM/resin printer, or fibre/CO₂/diode laser can actually cut — shown as a colour-coded picture or live in 3D, with a saved library for your own tools
-
-**Saving**
-- **16-bit & 8-bit greyscale PNG** height maps (full 16-bit precision for CNC and lasers)
-- **Watertight binary STL** in millimetres with optional backing plate, **silicone pour box**, **mould mode** (invert & mirror), and **print-bed tiling**
+**Exports (Built for CAM, Lasers &amp; Slicers)**
+- **16-bit &amp; 8-bit greyscale PNG** height maps *(use 16-bit PNG for CNC routers and fibre lasers)*
+- **Watertight binary STL** in exact millimetres with optional backing plate, **silicone pour box**, **mould invert/mirror mode**, and **print-bed tiling**
 - **Lithophane STL** with interactive backlit and 3D preview
 - **Normal map PNG** (OpenGL tangent-space)
-- **`.relief` project files** that bundle your image, maps, settings and brushwork into one file, plus automatic session restore
+- **`.relief` project files** bundling your image, maps, settings and brushwork into one portable file, with automatic session restore
 
 ---
 
-## How it works
+## Quick Start in 3 Steps
 
-| Step | What you do |
+| Step | What to do |
 |---|---|
-| **1 · Generate** | Drop a picture (or open a saved `.relief` project), choose **Fast**, **High** or **Ultra**, and press **Generate Relief**. |
-| **2 · Sculpt** | Pick a preset (or click **Decide for me…**), fine-tune shape, edges and brushwork, and inspect the result in **Shaded**, **3D** and **Process sim**. |
-| **3 · Export** | Save a 16-bit PNG height map, watertight STL, lithophane STL, normal map, or `.relief` project. |
+| **1 · Generate** | Drop any photo, coin, sculpture, or 2D artwork into Relief Forge, choose **Fast**, **High**, or **Ultra**, and click **Generate Relief**. |
+| **2 · Sculpt &amp; Check** | Pick a **Preset** (or click **Decide for me…**), tweak depth &amp; background cutoff if needed, spin it in **3D**, and verify tool reach in **Process sim**. |
+| **3 · Export** | Save a **16-bit PNG** (for LightBurn / EZCAD / Aspire / VCarve / Carveco) or a **watertight STL** (for CNC CAM, SLA/FDM slicers, or casting moulds). |
 
-### Which preset?
+### Recommended Niche Starting Recipes
 
-Start in the **Recommended** group at the top of the Preset menu:
-
-| Subject | Recommended preset |
-|---|---|
-| Not sure / general | **True Sculpt · all-rounder**, or press **Decide for me…** |
-| Coin or medallion | **Coin & Medallion** |
-| Face, glasses, pet or portrait | **Portrait & Pet** |
-| Statue, bust or classical drapery | **Statue & High Relief** |
-| Badge, crest, logo, tattoo or 2D art | **2D Art, Badge & Crest** |
-| Shallow 1–3 mm laser, watch gears, fossils or carved panel | **Shallow Laser & CNC Panel** |
-| Starting from scratch | **Neutral · base only** |
-
-![Relief Forge 3D showroom: carved medallion rendered in Aged Bronze](docs/images/3d.png)
-
-![Process sim: a 3 mm ball-nose on a 150 mm relief, red where the bit cannot reach](docs/images/process-sim.png)
+| What you're making | Starting Preset | Typical Real-World Depth | Best Export |
+|---|---|---|---|
+| **Brass / Silver Challenge Coin** *(Fibre Laser)* | **Coin &amp; Medallion** + *Rim lock* | `40–55 mm` wide · `1.5–3.0 mm` deep | **16-bit PNG** *(LightBurn / EZCAD)* |
+| **Hardwood CNC Wall Plaque** *(Walnut / Oak)* | **Anchored · all-rounder** or **Statue &amp; High Relief** | `180–300 mm` wide · `10–18 mm` deep | **16-bit PNG** or **Watertight STL** |
+| **8K Resin Relief Panel / Silicone Mould** | **Anchored · all-rounder** + *Mould draft* | `100–180 mm` wide · `8–15 mm` deep | **Watertight STL** *(+ optional Pour Box)* |
+| **2D Logo / Vector / Tattoo Crest** | **2D Art, Badge &amp; Crest** | `80–160 mm` wide · `3–8 mm` deep | **16-bit PNG** or **Watertight STL** |
+| **Carved Pet or Family Keepsake** | **Portrait &amp; Pet** | `140–200 mm` wide · `8–12 mm` deep | **Watertight STL** or **16-bit PNG** |
 
 ---
 
-## Tips
+## Tips for Best Results
 
-- **Input quality still helps, even with the v2.4 engine.** The integrated engine handles real-world photos, eyeglasses/sunglasses glare, vintage sepia portraits, mechanical watch gears, chrome hardware, challenge coins with specular glare, dark fur, wildlife, ornate carvings, and flat 2D artwork (engravings, tattoo flash, vectors, manga/comics, line-art) out of the box — while a sharp, evenly lit subject on transparency or studio chroma gives the cleanest possible cutout.
-- **Matte stone look for hero pieces.** For extreme reflections or pitch-black shadows where fine detail isn't visible in the raw photo, converting to matte white stone first still unlocks the ultimate sculpted ceiling.
-- **Use 16-bit PNG for CNC and fibre lasers.** 8-bit height maps have only 256 levels and show visible stair-stepping on smooth curves.
-- **Check Process sim before cutting.** Red highlights show narrow crevices your chosen bit cannot reach, letting you plan a smaller finishing / rest-pass bit before you clamp stock to the bed.
-- **Save `.relief` projects** so you can revisit presets, brushwork and exports later without re-running generation.
+- **Always use 16-bit PNG for CNC and fibre lasers.** Standard 8-bit greyscale only has 256 levels and leaves visible contour stair-stepping on smooth cheeks, domes, and wood grain.
+- **Check Process sim before cutting.** Red highlights show narrow crevices your chosen ball-nose or laser beam cannot reach — ideal for picking the right finishing bit before clamping stock.
+- **Keep coins &amp; crests uncropped.** Leaving a little breathing room around circular coin rims and wingtips lets `Rim lock` and `Smart Subject` lock onto clean edges all the way around.
+- **Save `.relief` projects** so you can revisit presets, materials, and exports anytime without re-generating.
 
 ---
 
 ## Licence
 
-**Relief Forge** © 2026 Garyck Arntzen. Free to use. All rights reserved: no copying, modification or redistribution of the application without permission. Provided as is, without warranty. The reliefs, height maps and STLs you create with it are yours — including for commercial work. See [LICENSE](LICENSE).
+**Relief Forge** © 2026 Garyck Arntzen. Free to use. All rights reserved: no copying, modification or redistribution of the application without permission. Provided as is, without warranty. **The reliefs, 16-bit height maps, and STLs you create with Relief Forge are 100% yours — including for commercial work.** See [LICENSE](LICENSE).
 
 <p align="center">
   <img src="docs/images/logo.svg" alt="Relief Forge" width="44">
