@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SnazzyGaz/Relief-Forge/releases/latest"><b>⬇ Download v2.6.0 (Windows &amp; Linux)</b></a> ·
+  <a href="https://github.com/SnazzyGaz/Relief-Forge/releases/latest"><b>⬇ Download v2.6.0 (Windows · Linux · macOS)</b></a> ·
   <a href="https://snazzygaz.itch.io/relief-forge"><b>Itch.io Storefront</b></a> ·
   <a href="docs/GUIDE.md"><b>📖 User Guide</b></a> ·
   <a href="docs/LASER_AND_CNC.md"><b>🔥 Laser &amp; CNC Playbook</b></a> ·
@@ -74,12 +74,13 @@ Inspect your carving at true millimetre dimensions across stone, metal, wood, an
 | **Windows Installer** *(recommended)* | [`Relief-Forge-2.6.0-windows-setup.exe`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | One-click install with Start Menu &amp; Desktop shortcuts + automatic update notifications |
 | **Windows Portable** | [`Relief-Forge-2.6.0-windows-portable.zip`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | Unzip and run anywhere — no installation required |
 | **Linux x64 AppImage** | [`Relief-Forge-2.6.0-linux-x86_64.AppImage`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | `chmod +x` and run on Ubuntu, Fedora, Arch, Mint, SteamOS, etc. (Vulkan/WebGPU GPU + native CPU fallback) |
+| **macOS Apple Silicon (M1–M4)** | [`Relief-Forge-2.6.0-macos-arm64.dmg`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | Drag to Applications, then run `xattr -cr "/Applications/Relief Forge.app"` once in Terminal (unsigned indie build; runs on Metal WebGPU) |
 
 > **100% Free / Pay What You Want.** Also available on [Itch.io](https://snazzygaz.itch.io/relief-forge). Everything runs offline on your own machine — zero accounts, zero telemetry, zero per-image fees. Everything you export (16-bit PNGs, STLs, normal maps) is yours to keep and sell, including for commercial workshop production.
 
 ### System Requirements
-- **OS:** Windows 10/11 (64-bit) or Linux x86_64 (`AppImage` — requires FUSE2, or run with `--appimage-extract-and-run`)
-- **GPU:** Any DirectX 12 / Vulkan / WebGPU-capable graphics card recommended for fast generation (automatic multi-threaded native CPU fallback included)
+- **OS:** Windows 10/11 (64-bit), Linux x86_64 (`AppImage`), or macOS Apple Silicon (`M1–M4` `.dmg`)
+- **GPU:** Any DirectX 12 / Metal / Vulkan / WebGPU-capable graphics card recommended for fast generation (automatic multi-threaded native CPU fallback included)
 - **Zero setup:** The unified relief engine is bundled inside the app — launch, drop an image, and go.
 
 ---

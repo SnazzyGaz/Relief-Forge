@@ -30,10 +30,11 @@ For dedicated machine settings (**LightBurn 3D Sliced**, **EZCAD**, **Vectric As
 | **Windows Installer** (`Relief-Forge-*-windows-setup.exe`) | Most Windows users | One-click install with Start Menu & Desktop shortcuts and notify-first update checks. |
 | **Windows Portable** (`Relief-Forge-*-windows-portable.zip`) | USB drives / locked-down PCs | Unzip anywhere and launch `Relief Forge.exe`. No installation required. |
 | **Linux x64 AppImage** (`Relief-Forge-*-linux-x86_64.AppImage`) | Ubuntu, Fedora, Arch, Mint, SteamOS | `chmod +x Relief-Forge-*.AppImage` and run (or `--appimage-extract-and-run` if FUSE2 isn't installed). |
+| **macOS Apple Silicon** (`Relief-Forge-*-macos-arm64.dmg`) | Mac M1 / M2 / M3 / M4 | Drag to Applications, then run `xattr -cr "/Applications/Relief Forge.app"` once in Terminal to clear Gatekeeper (unsigned indie build). Uses Metal WebGPU. |
 
 ### Requirements
-- **OS:** Windows 10/11 (64-bit) or Linux x86_64
-- **GPU:** Any DirectX 12 / Vulkan / WebGPU-capable graphics card (NVIDIA, AMD, or Intel) is recommended for fast generation. Automatic multi-threaded native CPU fallback is included if no hardware GPU is available.
+- **OS:** Windows 10/11 (64-bit), Linux x86_64, or macOS Apple Silicon (ARM64)
+- **GPU:** Any DirectX 12 / Metal / Vulkan / WebGPU-capable graphics card (NVIDIA, AMD, Apple Silicon, or Intel) is recommended for fast generation. Automatic multi-threaded native CPU fallback is included if no hardware GPU is available.
 - **Zero setup:** The **Unified v11 Relief Engine** is bundled inside the app. There are no Python environments, no external model downloads, no accounts, and no cloud connections required.
 
 ### Privacy & Offline Guarantee
