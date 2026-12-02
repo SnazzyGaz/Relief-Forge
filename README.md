@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SnazzyGaz/Relief-Forge/releases/latest"><b>⬇ Download v2.6.0 (Windows · Linux · macOS)</b></a> ·
+  <a href="https://github.com/SnazzyGaz/Relief-Forge/releases/latest"><b>⬇ Download v2.6.1 (Windows · Linux · macOS)</b></a> ·
   <a href="https://snazzygaz.itch.io/relief-forge"><b>Itch.io Storefront</b></a> ·
   <a href="docs/GUIDE.md"><b>📖 User Guide</b></a> ·
   <a href="docs/LASER_AND_CNC.md"><b>🔥 Laser &amp; CNC Playbook</b></a> ·
@@ -19,8 +19,9 @@
 
 ---
 
-## What's New in v2.6.0
+## What's New in v2.6.1
 
+- **100% Zero-CDN Offline Across Windows, Linux &amp; macOS:** Local Three.js (`r160`), local `onnxruntime-web` + WASM runtime, and local Manrope &amp; IBM Plex Mono `.woff2` fonts are now bundled inside every desktop build — zero external CDN requests even on first launch, plus published SHA-256 checksums for every release binary.
 - **Unified v11 Relief Engine:** Trained on path-traced Cycles metal, slate, stone, filigree, challenge-coin typography, and flat 2D vector reliefs alongside real photos and sculptures — sharper coin rims, crisper lettering, cleaner 2D pillow-domed geometry, and zero glare traps, while preserving v10.1's Smart Subject cutouts.
 - **LightBurn / Fibre Laser 3D Slice Export Physics:** Built-in 16-bit PNG material ablation curves (**Brass / Bronze**, **Steel / Titanium**, **CO₂ Slate**, **Hardwood**), **Zero-floor background clamp** (skips empty air passes in LightBurn 3D Sliced), **Invert height map**, and a live **LightBurn pass estimator**.
 - **In-App Quick Guide &amp; About (`?` / `F1`):** Instant 3-tab reference built right into the header with starting recipes, Laser &amp; CNC tips, keyboard shortcuts, and commercial-use licence details — plus full external documentation in **[`docs/GUIDE.md`](docs/GUIDE.md)** and **[`docs/LASER_AND_CNC.md`](docs/LASER_AND_CNC.md)**.
@@ -71,8 +72,8 @@ Inspect your carving at true millimetre dimensions across stone, metal, wood, an
 
 | Edition | Download | Notes |
 |---|---|---|
-| **Windows Installer** *(recommended)* | [`Relief-Forge-2.6.0-windows-setup.exe`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | One-click install with Start Menu &amp; Desktop shortcuts + automatic update notifications |
-| **Windows Portable** | [`Relief-Forge-2.6.0-windows-portable.zip`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | Unzip and run anywhere — no installation required |
+| **Windows Installer** *(recommended)* | [`Relief-Forge-2.6.1-windows-setup.exe`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | One-click install with Start Menu &amp; Desktop shortcuts + automatic update notifications |
+| **Windows Portable** | [`Relief-Forge-2.6.1-windows-portable.zip`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | Unzip and run anywhere — no installation required |
 | **Linux x64 AppImage** | [`Relief-Forge-2.6.0-linux-x86_64.AppImage`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | `chmod +x` and run on Ubuntu, Fedora, Arch, Mint, SteamOS, etc. (Vulkan/WebGPU GPU + native CPU fallback) |
 | **macOS Apple Silicon (M1–M4)** | [`Relief-Forge-2.6.0-macos-arm64.dmg`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | Drag to Applications, then run `xattr -cr "/Applications/Relief Forge.app"` once in Terminal (unsigned indie build; runs on Metal WebGPU) |
 

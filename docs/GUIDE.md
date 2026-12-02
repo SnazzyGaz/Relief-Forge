@@ -1,6 +1,6 @@
 # Relief Forge — User Guide
 
-> **Applies to Relief Forge v2.6.0 (Unified v11 Local GPU Engine)**
+> **Applies to Relief Forge v2.6.x (Unified v11 Local GPU Engine)**
 > Turn any photo, challenge coin, sculpture render, stoneware, filigree, or 2D vector into a carvable 3D bas-relief — 100% offline on your GPU.
 
 For dedicated machine settings (**LightBurn 3D Sliced**, **EZCAD**, **Vectric Aspire / VCarve**, **Carveco**, **SLA/FDM**, and **silicone moulds**), see the companion **[Laser, CNC & 3D Printing Playbook](LASER_AND_CNC.md)**.
