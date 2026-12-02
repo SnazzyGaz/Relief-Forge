@@ -27,12 +27,13 @@ For dedicated machine settings (**LightBurn 3D Sliced**, **EZCAD**, **Vectric As
 ### Editions
 | Edition | Best for | Notes |
 |---|---|---|
-| **Windows Installer** (`Relief-Forge-*-windows-setup.exe`) | Most users | One-click install with Start Menu & Desktop shortcuts and notify-first update checks. |
+| **Windows Installer** (`Relief-Forge-*-windows-setup.exe`) | Most Windows users | One-click install with Start Menu & Desktop shortcuts and notify-first update checks. |
 | **Windows Portable** (`Relief-Forge-*-windows-portable.zip`) | USB drives / locked-down PCs | Unzip anywhere and launch `Relief Forge.exe`. No installation required. |
+| **Linux x64 AppImage** (`Relief-Forge-*-linux-x86_64.AppImage`) | Ubuntu, Fedora, Arch, Mint, SteamOS | `chmod +x Relief-Forge-*.AppImage` and run (or `--appimage-extract-and-run` if FUSE2 isn't installed). |
 
 ### Requirements
-- **OS:** Windows 10 or Windows 11 (64-bit)
-- **GPU:** Any DirectX 12 / WebGPU-capable graphics card (NVIDIA, AMD, or Intel) is recommended for fast generation. Automatic native CPU fallback is included if no compatible GPU is detected.
+- **OS:** Windows 10/11 (64-bit) or Linux x86_64
+- **GPU:** Any DirectX 12 / Vulkan / WebGPU-capable graphics card (NVIDIA, AMD, or Intel) is recommended for fast generation. Automatic multi-threaded native CPU fallback is included if no hardware GPU is available.
 - **Zero setup:** The **Unified v11 Relief Engine** is bundled inside the app. There are no Python environments, no external model downloads, no accounts, and no cloud connections required.
 
 ### Privacy & Offline Guarantee
