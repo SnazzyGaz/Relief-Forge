@@ -1,6 +1,6 @@
 # Relief Forge — Laser, CNC & 3D Printing Playbook
 
-Practical, shop-tested export workflows for turning **Relief Forge v2.6.0** height maps and STLs into real brass coins, slate coasters, hardwood plaques, resin masters, silicone moulds, and backlit lithophanes.
+Practical, shop-tested export workflows for turning **Relief Forge v2.7** height maps and STLs into real brass coins, slate coasters, hardwood plaques, resin masters, silicone moulds, and backlit lithophanes.
 
 For a full overview of every button and slider inside the app, see the **[User Guide](GUIDE.md)**.
 
@@ -23,7 +23,7 @@ For a full overview of every button and slider inside the app, see the **[User G
 
 ## 1. Fibre Laser Deep Engraving (LightBurn 3D Sliced & EZCAD)
 
-Deep-engraving challenge coins, Zippo lighters, knife scales, and signet medallions on a **MOPA / JPT / Raycus fibre laser** is where Relief Forge's **v11 Unified Engine** and **v2.6 Laser Export Physics** shine.
+Deep-engraving challenge coins, Zippo lighters, knife scales, and signet medallions on a **MOPA / JPT / Raycus fibre laser** is where Relief Forge's **v12 Unified Engine** and **Laser Export Physics** shine.
 
 ### Step-by-Step in Relief Forge
 1. **Generate at `High` (2048 px) or `Ultra` (3072 px).** Keep a little breathing room around circular coins so the rim is never clipped.

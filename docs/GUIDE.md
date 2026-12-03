@@ -1,6 +1,6 @@
 # Relief Forge — User Guide
 
-> **Applies to Relief Forge v2.6.x (Unified v11 Local GPU Engine)**
+> **Applies to Relief Forge v2.7.x (Unified v12 Local GPU Engine)**
 > Turn any photo, challenge coin, sculpture render, stoneware, filigree, or 2D vector into a carvable 3D bas-relief — 100% offline on your GPU.
 
 For dedicated machine settings (**LightBurn 3D Sliced**, **EZCAD**, **Vectric Aspire / VCarve**, **Carveco**, **SLA/FDM**, and **silicone moulds**), see the companion **[Laser, CNC & 3D Printing Playbook](LASER_AND_CNC.md)**.
@@ -35,7 +35,8 @@ For dedicated machine settings (**LightBurn 3D Sliced**, **EZCAD**, **Vectric As
 ### Requirements
 - **OS:** Windows 10/11 (64-bit), Linux x86_64, or macOS Apple Silicon (ARM64)
 - **GPU:** Any DirectX 12 / Metal / Vulkan / WebGPU-capable graphics card (NVIDIA, AMD, Apple Silicon, or Intel) is recommended for fast generation. Automatic multi-threaded native CPU fallback is included if no hardware GPU is available.
-- **Zero setup:** The **Unified v11 Relief Engine** is bundled inside the app. There are no Python environments, no external model downloads, no accounts, and no cloud connections required.
+- **Zero setup:** The **Unified v12 Relief Engine** is bundled inside the app. There are no Python environments, no external model downloads, no accounts, and no cloud connections required.
+- **7 built-in languages:** Switch between English, Deutsch, Español, Français, Português (BR), 中文 (简体), and 日本語 anytime from the top bar.
 
 ### Privacy & Offline Guarantee
 All relief generation, 3D rendering, and exports run **100% locally** on your machine — including on air-gapped workshop PCs with zero internet access. Your images, height maps, and STLs never leave your PC. There is zero telemetry, zero tracking, and zero per-image credits; packaged builds only check GitHub Releases for app updates when online (silently skipped when offline).
@@ -44,7 +45,7 @@ All relief generation, 3D rendering, and exports run **100% locally** on your ma
 
 ## 2. Choosing Good Source Images
 
-The **v11 Unified Engine** works straight on real-world photos, glossy metallic coins, intricate filigree & stonework, portraits, pets, classical statues, and flat 2D black-and-white graphics.
+The **v12 Unified Engine** works straight on real-world photos, glossy metallic coins, intricate filigree & stonework, portraits, pets, mechanical bevels, classical statues, and flat 2D logos/vectors.
 
 A few quick habits unlock the cleanest possible carvings:
 - **Leave breathing room around the edges.** Avoid cropping circular coin rims, wingtips, or horns right against the frame — a small margin lets **Smart Subject** and **Rim lock** wrap cleanly all the way around.
@@ -202,7 +203,7 @@ Right-click any 2D preview (or press `Ctrl+C`) to **Copy image** straight to you
 - Nudge **Background cutoff** slightly upward, or grab the **Remove** brush to tidy up isolated spots in seconds.
 
 ### Very dark shadows or harsh reflections in a raw photo
-- While v11 handles specular metal and dramatic portraits cleanly, extreme pitch-black shadows with zero visible pixels cannot invent missing detail. Brightening shadows slightly in a photo editor before dropping the image into Relief Forge will immediately reveal sharper surface detail.
+- While v12 handles specular metal and dramatic portraits cleanly, extreme pitch-black shadows with zero visible pixels cannot invent missing detail. Brightening shadows slightly in a photo editor before dropping the image into Relief Forge will immediately reveal sharper surface detail.
 
 ---
 
