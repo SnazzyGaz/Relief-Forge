@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SnazzyGaz/Relief-Forge/releases/latest"><b>⬇ Download v2.7.0 (Windows · Linux · macOS)</b></a> ·
+  <a href="https://github.com/SnazzyGaz/Relief-Forge/releases/latest"><b>⬇ Download v2.7.1 (Windows · Linux · macOS)</b></a> ·
   <a href="https://snazzygaz.itch.io/relief-forge"><b>Itch.io Storefront</b></a> ·
   <a href="docs/GUIDE.md"><b>📖 User Guide</b></a> ·
   <a href="docs/LASER_AND_CNC.md"><b>🔥 Laser &amp; CNC Playbook</b></a> ·
@@ -19,8 +19,9 @@
 
 ---
 
-## What's New in v2.7.0
+## What's New in v2.7.1
 
+- **Cleaner High &amp; Ultra Tiled Depth *(v2.7.1 hotfix)*:** Fixed dark depth artifacts in tiled passes and improved tile blending &amp; border alignment for smoother, more consistent high-res reliefs.
 - **Upgraded MoGe-2 Fine-Tune to v12 (*Codename: Maker*):** Improved across all 10/10 benchmarks vs v11 with zero regressions — **61% lower** surface error on 2D logos &amp; badges, **52% lower** on real-world portraits &amp; pets, and **37–49% lower** (**3.8×–4.6×** cleaner depth) on mechanical parts, steps &amp; bevels, while also sharpening laser coins, filigree, and slate.
 - **7 Built-In Languages:** Full UI, Process sim, menus, and 3D Showroom in English, Deutsch, Español, Français, Português (BR), 中文 (简体), and 日本語 — switch anytime from the top bar.
 - **100% Zero-CDN Offline Across Windows, Linux &amp; macOS:** Local Three.js (`r160`), local `onnxruntime-web` + WASM runtime, and local Manrope &amp; IBM Plex Mono `.woff2` fonts are bundled inside every desktop build — zero external CDN requests even on first launch, plus the Windows portable sandbox fix.
@@ -78,10 +79,10 @@ Inspect your carving at true millimetre dimensions across stone, metal, wood, an
 
 | Edition | Download | Notes |
 |---|---|---|
-| **Windows Installer** *(recommended)* | [`Relief-Forge-2.7.0-windows-setup.exe`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | One-click install with Start Menu &amp; Desktop shortcuts + automatic update notifications |
-| **Windows Portable** | [`Relief-Forge-2.7.0-windows-portable.zip`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | Unzip and run anywhere — no installation required |
-| **Linux x64 AppImage** | [`Relief-Forge-2.7.0-linux-x86_64.AppImage`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | `chmod +x` and run on Ubuntu, Fedora, Arch, Mint, SteamOS, etc. (Vulkan/WebGPU GPU + native CPU fallback) |
-| **macOS Apple Silicon (M1–M4)** | [`Relief-Forge-2.7.0-macos-arm64.dmg`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | Drag to Applications, then run `xattr -cr "/Applications/Relief Forge.app"` once in Terminal (unsigned indie build; runs on Metal WebGPU) |
+| **Windows Installer** *(recommended)* | [`Relief-Forge-2.7.1-windows-setup.exe`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | One-click install with Start Menu &amp; Desktop shortcuts + automatic update notifications |
+| **Windows Portable** | [`Relief-Forge-2.7.1-windows-portable.zip`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | Unzip and run anywhere — no installation required |
+| **Linux x64 AppImage** | [`Relief-Forge-2.7.1-linux-x86_64.AppImage`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | `chmod +x` and run on Ubuntu, Fedora, Arch, Mint, SteamOS, etc. (Vulkan/WebGPU GPU + native CPU fallback) |
+| **macOS Apple Silicon (M1–M4)** | [`Relief-Forge-2.7.1-macos-arm64.dmg`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | Drag to Applications, then run `xattr -cr "/Applications/Relief Forge.app"` once in Terminal (unsigned indie build; runs on Metal WebGPU) |
 
 > **100% Free / Pay What You Want.** Also available on [Itch.io](https://snazzygaz.itch.io/relief-forge). Everything runs offline on your own machine — zero accounts, zero telemetry, zero per-image fees. Everything you export (16-bit PNGs, STLs, normal maps) is yours to keep and sell, including for commercial workshop production.
 
