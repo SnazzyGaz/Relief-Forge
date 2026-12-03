@@ -28,6 +28,12 @@
 
 ---
 
+## About the Engine
+
+Relief Forge runs a proprietary fine-tuned model built on the MoGe-2 architecture, trained specifically on a high-res orthographic relief dataset (coins, plaques, sculptures, portraits, and emblems) to output flat-plane depth, surface normals, and subject cutouts in one local pass. Both the model and the sculpting tools are actively worked on and keep improving over time.
+
+---
+
 ## Across Every Maker Niche
 
 Drop almost anything in — real outdoor photos with busy backgrounds, dark dramatic portraits, metallic challenge coins, knife scales &amp; filigree, ornate stonework, wildlife carvings, pet portraits, classical statues, or flat 2D black-and-white vectors — and **Relief Forge 2.6** predicts orthographic depth, sculptural surface normals, and an automatic **Smart Subject** cutout in one local pass.
