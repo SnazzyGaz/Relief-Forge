@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/banner.jpg" alt="Relief Forge 2.7 — Turn any photo, coin, sculpture, filigree, or 2D artwork into a carvable bas-relief locally on your GPU.">
+  <img src="docs/images/banner.jpg" alt="Relief Forge 3.0 — Turn any photo, coin, sculpture, filigree, or 2D artwork into a carvable bas-relief locally on your GPU.">
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SnazzyGaz/Relief-Forge/releases/latest"><b>⬇ Download v2.7.1 (Windows · Linux · macOS)</b></a> ·
+  <a href="https://github.com/SnazzyGaz/Relief-Forge/releases/latest"><b>⬇ Download v3.0.0 (Windows · Linux · macOS)</b></a> ·
   <a href="https://snazzygaz.itch.io/relief-forge"><b>Itch.io Storefront</b></a> ·
   <a href="docs/GUIDE.md"><b>📖 User Guide</b></a> ·
   <a href="docs/LASER_AND_CNC.md"><b>🔥 Laser &amp; CNC Playbook</b></a> ·
@@ -19,13 +19,12 @@
 
 ---
 
-## What's New in v2.7.1
+## What's New in v3.0.0
 
-- **Cleaner High &amp; Ultra Tiled Depth *(v2.7.1 hotfix)*:** Fixed dark depth artifacts in tiled passes and improved tile blending &amp; border alignment for smoother, more consistent high-res reliefs.
-- **Upgraded MoGe-2 Fine-Tune to v12 (*Codename: Maker*):** Improved across all 10/10 benchmarks vs v11 with zero regressions — **61% lower** surface error on 2D logos &amp; badges, **52% lower** on real-world portraits &amp; pets, and **37–49% lower** (**3.8×–4.6×** cleaner depth) on mechanical parts, steps &amp; bevels, while also sharpening laser coins, filigree, and slate.
-- **7 Built-In Languages:** Full UI, Process sim, menus, and 3D Showroom in English, Deutsch, Español, Français, Português (BR), 中文 (简体), and 日本語 — switch anytime from the top bar.
-- **100% Zero-CDN Offline Across Windows, Linux &amp; macOS:** Local Three.js (`r160`), local `onnxruntime-web` + WASM runtime, and local Manrope &amp; IBM Plex Mono `.woff2` fonts are bundled inside every desktop build — zero external CDN requests even on first launch, plus the Windows portable sandbox fix.
-- **What's New on Upgrade &amp; UI Polish:** One-time update summary after upgrading, clean truncation for long autosaved filenames, plus the built-in **Quick Guide &amp; About (`?` / `F1`)** and **[`docs/GUIDE.md`](docs/GUIDE.md)** / **[`docs/LASER_AND_CNC.md`](docs/LASER_AND_CNC.md)**.
+- **Studio Mode + Pro Mode:** Starts in **Studio Mode** with 5 adaptive dials for Coins &amp; Medallions, 2D Logos &amp; Badges, and Sculptures &amp; Portraits. Switch between **Studio** and **Pro** in the sidebar at any time without losing edits to access all 43 sliders, Tone Curve, Pre/Post layers, and depth/normal views.
+- **12 Built-In Languages:** Added Italiano, Polski, Русский, Bahasa Indonesia, and 한국어 alongside English, Deutsch, Español, Français, Português (BR), 简体中文, and 日本語 across menus, tooltips, Process Sim, and the 3D view.
+- **Background Startup Loading:** Model decryption and initialization run off the UI thread with lower startup RAM usage. Runs the bundled v12 local GPU relief engine.
+- **UI &amp; Stability Fixes:** One-click Subject Mask toggle with expandable Mask Tools, fixed `Ctrl+Z` Undo mask state handling, prevented double-click generation collisions, fixed GPU recovery fallback, and fixed Polish/Russian 3D Viewer pluralization.
 
 ---
 
@@ -37,7 +36,7 @@ Relief Forge runs a proprietary fine-tuned model built on the MoGe-2 architectur
 
 ## Across Every Maker Niche
 
-Drop almost anything in — real outdoor photos with busy backgrounds, dark dramatic portraits, metallic challenge coins, knife scales &amp; filigree, ornate stonework, wildlife carvings, pet portraits, classical statues, mechanical bevels, or flat 2D logos &amp; vectors — and **Relief Forge 2.7** predicts orthographic depth, sculptural surface normals, and an automatic **Smart Subject** cutout in one local pass.
+Drop almost anything in — real outdoor photos with busy backgrounds, dark dramatic portraits, metallic challenge coins, knife scales &amp; filigree, ornate stonework, wildlife carvings, pet portraits, classical statues, mechanical bevels, or flat 2D logos &amp; vectors — and **Relief Forge 3.0** predicts orthographic depth, sculptural surface normals, and an automatic **Smart Subject** cutout in one local pass.
 
 <p align="center">
   <img src="docs/images/niche-showcase.jpg" alt="Relief Forge across six maker niches: busy outdoor photos, moody portraits, challenge coins, wood CNC plaques, 2D vectors, pet keepsakes, 8K resin panels and classical marble.">
@@ -79,10 +78,10 @@ Inspect your carving at true millimetre dimensions across stone, metal, wood, an
 
 | Edition | Download | Notes |
 |---|---|---|
-| **Windows Installer** *(recommended)* | [`Relief-Forge-2.7.1-windows-setup.exe`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | One-click install with Start Menu &amp; Desktop shortcuts + automatic update notifications |
-| **Windows Portable** | [`Relief-Forge-2.7.1-windows-portable.zip`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | Unzip and run anywhere — no installation required |
-| **Linux x64 AppImage** | [`Relief-Forge-2.7.1-linux-x86_64.AppImage`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | `chmod +x` and run on Ubuntu, Fedora, Arch, Mint, SteamOS, etc. (Vulkan/WebGPU GPU + native CPU fallback) |
-| **macOS Apple Silicon (M1–M4)** | [`Relief-Forge-2.7.1-macos-arm64.dmg`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | Drag to Applications, then run `xattr -cr "/Applications/Relief Forge.app"` once in Terminal (unsigned indie build; runs on Metal WebGPU) |
+| **Windows Installer** *(recommended)* | [`Relief-Forge-3.0.0-windows-setup.exe`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | One-click install with Start Menu &amp; Desktop shortcuts + automatic update notifications |
+| **Windows Portable** | [`Relief-Forge-3.0.0-windows-portable.zip`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | Unzip and run anywhere — no installation required |
+| **Linux x64 AppImage** | [`Relief-Forge-3.0.0-linux-x86_64.AppImage`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | `chmod +x` and run on Ubuntu, Fedora, Arch, Mint, SteamOS, etc. (Vulkan/WebGPU GPU + native CPU fallback) |
+| **macOS Apple Silicon (M1–M4)** | [`Relief-Forge-3.0.0-macos-arm64.dmg`](https://github.com/SnazzyGaz/Relief-Forge/releases/latest) | Drag to Applications, then run `xattr -cr "/Applications/Relief Forge.app"` once in Terminal (unsigned indie build; runs on Metal WebGPU) |
 
 > **100% Free / Pay What You Want.** Also available on [Itch.io](https://snazzygaz.itch.io/relief-forge). Everything runs offline on your own machine — zero accounts, zero telemetry, zero per-image fees. Everything you export (16-bit PNGs, STLs, normal maps) is yours to keep and sell, including for commercial workshop production.
 
@@ -93,7 +92,7 @@ Inspect your carving at true millimetre dimensions across stone, metal, wood, an
 
 ---
 
-## Inside Relief Forge 2.7
+## Inside Relief Forge 3.0
 
 ### 1 · Smart Subject Background Cutout
 No more tedious manual masking on busy outdoor or studio photos. **Smart Subject** isolates the foreground statue, coin, portrait, or pet cleanly with a live **Background cutoff** slider, automatic speck cleanup, and optional **Keep / Remove** touch-up painting.
@@ -130,8 +129,9 @@ Simulate what your real **CNC router bit** (ball-nose, tapered ball-nose, V-bit,
 - **Smart Subject masking**: automatic transparency, chroma backdrop, or AI **Smart Subject** cutout with live **Background cutoff**, speck fill, edge smoothing, and **Keep / Remove** paint brush
 - **Right-click clipboard workflow**: right-click any 2D preview (Height map, Shaded, Normals, Depth, Mask) to **Copy image (`Ctrl+C`)** or **Save PNG…** straight into your workflow
 
-**Sculpting &amp; Presets**
-- **8 purpose-built Recommended presets** (*Anchored · all-rounder*, *Bas-Relief · 6–10 mm*, *Shallow Relief · 3–6 mm*, *Coin &amp; Medallion*, *Portrait &amp; Pet*, *Statue &amp; High Relief*, *2D Art, Badge &amp; Crest*, *Neutral · base only*) plus **Decide for me…** side-by-side comparison
+**Sculpting (Studio &amp; Pro Modes)**
+- **Studio Mode** *(default)*: 5 adaptive dials tailored automatically to **Coins &amp; Medallions**, **2D Logos &amp; Badges**, or **Sculptures &amp; Portraits**, plus a one-click Subject Mask toggle and expandable Mask Tools
+- **Pro Mode &amp; Presets**: switch anytime from the top of the sidebar (without losing edits) for **8 purpose-built Recommended presets** (*Anchored · all-rounder*, *Bas-Relief · 6–10 mm*, *Shallow Relief · 3–6 mm*, *Coin &amp; Medallion*, *Portrait &amp; Pet*, *Statue &amp; High Relief*, *2D Art, Badge &amp; Crest*, *Neutral · base only*) plus **Decide for me…** side-by-side comparison
 - **Shape, finish &amp; edge tools**: depth anchoring, relief compression, field &amp; ring levelling, detail EQ, crease deepening, interactive height curve, soft edge roll-off, **Rim lock** for even 360° coin edges, and **Mould draft** for clean silicone/resin release
 - **Touch-up brush &amp; layers**: Raise / Lower / Smooth brushwork, Pre/Post height layers, custom preset export/import, and full **Undo / Redo** (`Ctrl+Z` / `Ctrl+Y`)
 
@@ -159,7 +159,7 @@ Simulate what your real **CNC router bit** (ball-nose, tapered ball-nose, V-bit,
 | Step | What to do |
 |---|---|
 | **1 · Generate** | Drop any photo, coin, sculpture, or 2D artwork into Relief Forge, choose **Fast**, **High**, or **Ultra**, and click **Generate Relief**. |
-| **2 · Sculpt &amp; Check** | Pick a **Preset** (or click **Decide for me…**), tweak depth &amp; background cutoff if needed, spin it in **3D**, and verify tool reach in **Process sim**. |
+| **2 · Sculpt &amp; Check** | Adjust the **Studio Mode** dials — or switch to **Pro** for presets (**Decide for me…**) and all 43 sliders — spin it in **3D**, and verify tool reach in **Process sim**. |
 | **3 · Export** | Save a **16-bit PNG** (with optional LightBurn laser curve + zero-floor clamp) or a **watertight STL** (for CNC CAM, SLA/FDM slicers, or casting moulds). |
 
 ### Recommended Niche Starting Recipes

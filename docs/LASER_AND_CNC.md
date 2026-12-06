@@ -1,6 +1,8 @@
 # Relief Forge — Laser, CNC & 3D Printing Playbook
 
-Practical, shop-tested export workflows for turning **Relief Forge v2.7** height maps and STLs into real brass coins, slate coasters, hardwood plaques, resin masters, silicone moulds, and backlit lithophanes.
+Practical, shop-tested export workflows for turning **Relief Forge v3.0** height maps and STLs into real brass coins, slate coasters, hardwood plaques, resin masters, silicone moulds, and backlit lithophanes.
+
+> **Studio & Pro modes:** You can dial in most pieces straight from **Studio Mode**'s 5 adaptive dials (Coin / Logo / Sculpture) or flip the sidebar toggle to **Pro** whenever you want the exact named presets, **Rim lock**, or **Mould draft** referenced below.
 
 For a full overview of every button and slider inside the app, see the **[User Guide](GUIDE.md)**.
 

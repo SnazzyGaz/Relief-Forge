@@ -1,6 +1,6 @@
 # Relief Forge — User Guide
 
-> **Applies to Relief Forge v2.7.x (Unified v12 Local GPU Engine)**
+> **Applies to Relief Forge v3.0.x (Unified v12 Local GPU Engine)**
 > Turn any photo, challenge coin, sculpture render, stoneware, filigree, or 2D vector into a carvable 3D bas-relief — 100% offline on your GPU.
 
 For dedicated machine settings (**LightBurn 3D Sliced**, **EZCAD**, **Vectric Aspire / VCarve**, **Carveco**, **SLA/FDM**, and **silicone moulds**), see the companion **[Laser, CNC & 3D Printing Playbook](LASER_AND_CNC.md)**.
@@ -36,7 +36,7 @@ For dedicated machine settings (**LightBurn 3D Sliced**, **EZCAD**, **Vectric As
 - **OS:** Windows 10/11 (64-bit), Linux x86_64, or macOS Apple Silicon (ARM64)
 - **GPU:** Any DirectX 12 / Metal / Vulkan / WebGPU-capable graphics card (NVIDIA, AMD, Apple Silicon, or Intel) is recommended for fast generation. Automatic multi-threaded native CPU fallback is included if no hardware GPU is available.
 - **Zero setup:** The **Unified v12 Relief Engine** is bundled inside the app. There are no Python environments, no external model downloads, no accounts, and no cloud connections required.
-- **7 built-in languages:** Switch between English, Deutsch, Español, Français, Português (BR), 中文 (简体), and 日本語 anytime from the top bar.
+- **12 built-in languages:** Switch between English, Deutsch, Español, Français, Italiano, Português (BR), Polski, Русский, Bahasa Indonesia, 简体中文, 日本語, and 한국어 anytime from the top bar.
 
 ### Privacy & Offline Guarantee
 All relief generation, 3D rendering, and exports run **100% locally** on your machine — including on air-gapped workshop PCs with zero internet access. Your images, height maps, and STLs never leave your PC. There is zero telemetry, zero tracking, and zero per-image credits; packaged builds only check GitHub Releases for app updates when online (silently skipped when offline).
@@ -68,7 +68,12 @@ A few quick habits unlock the cleanest possible carvings:
 
 ## 4. Step 2 · Sculpt
 
-Cards in the Sculpt sidebar run in **top-to-bottom pipeline order** (jump to any card using the sticky **Pipeline** bar at the top):
+### Studio Mode vs Pro Mode
+Use the **`Studio | Pro`** switch at the top of the sidebar anytime — switching never discards your edits:
+- **Studio Mode** *(default)*: Auto-detects whether your image is a **Coin / Medallion**, **2D Logo / Badge**, or **Sculpture / Portrait** and gives you **5 tailored dials** plus a one-click **Subject Mask** toggle (click **Tools ▾** to open the full Mask Tools).
+- **Pro Mode**: Unlocks the full pipeline of presets, all 43 fine-tuning sliders, interactive **Tone Curve**, Pre/Post layers, **Decide for me…**, and raw depth/normal diagnostic views.
+
+In **Pro Mode**, cards in the Sculpt sidebar run in **top-to-bottom pipeline order** (jump to any card using the sticky **Pipeline** bar at the top):
 
 `Mask → Base → Pre → Shape → Finish → Post → Touch → Edges → Out`
 
